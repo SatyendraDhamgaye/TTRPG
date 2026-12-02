@@ -1,0 +1,2 @@
+ng build --configuration production --base-href /TTRPG/
+npx angular-cli-ghpages --dir=dist/vtt-local/browser
